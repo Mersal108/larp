@@ -2,3 +2,8 @@
 # Keep cache keys stable across Git checkout settings.
 crates/larp-shader/src/**/*.rs text eol=lf
 crates/larp-gpu/src/shader_cache.rs text eol=lf
+
+# The play fork's package files keep the line endings of LarpCity's package on every checkout.
+play/overlay/**/*.bat text eol=crlf
+play/overlay/**/*.txt text eol=crlf
+play/overlay/**/*.ps1 text eol=lf

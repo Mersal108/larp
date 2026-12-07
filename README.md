@@ -1,5 +1,7 @@
 # LarpCity (`larp`)
 
+> **You are on a fork: the `play` branch of [Mersal108/larp](https://github.com/Mersal108/larp).** It is LarpCity `v1.2.4` (Windows, NVIDIA) with one PC's launcher setup, and it is **not an official LarpCity build**. What it changes, how to run it and how to make the package from a clone: **[play/README.md](play/README.md)**. Everything below this note is LarpCity's own README, unchanged. Official LarpCity is at [larpcity/larp](https://github.com/larpcity/larp).
+
 [![CI](https://github.com/larpcity/larp/actions/workflows/ci.yml/badge.svg)](https://github.com/larpcity/larp/actions/workflows/ci.yml)
 [![Latest Release](https://img.shields.io/github/v/release/larpcity/larp?label=latest%20stable)](https://github.com/larpcity/larp/releases/latest)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
